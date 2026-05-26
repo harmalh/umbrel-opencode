@@ -1,15 +1,6 @@
 name: Release OpenCode To Umbrel Community Store
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "docker-compose.yml"
-      - "umbrel-app.yml"
-      - "assets/**"
-      - "hooks/**"
-      - ".github/workflows/release-to-umbrel-community-store.yml"
   workflow_dispatch:
     inputs:
       release_version:
