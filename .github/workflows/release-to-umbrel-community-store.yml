@@ -37,10 +37,10 @@ jobs:
           git ls-remote "https://x-access-token:${COMMUNITY_STORE_PAT}@github.com/harmalh/umbrel-community-store.git" HEAD >/dev/null
 
       - name: Checkout packaging repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Checkout community store repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.COMMUNITY_STORE_REPO }}
           ref: main
